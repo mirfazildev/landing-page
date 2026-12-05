@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STEPS — Har qadamda yengillik</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER: yuqoridagi menyu -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">STEPS<span>.</span></a>
+
+      <nav class="nav" id="nav">
+        <a href="#afzallik">Afzalliklar</a>
+        <a href="#kolleksiya">Kolleksiya</a>
+        <a href="#fikrlar">Fikrlar</a>
+        <a href="#buyurtma">Buyurtma</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-btn" id="cartBtn" type="button">
+          🛒 Savat <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Menyu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO: birinchi katta ekran -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="badge">Yangi kolleksiya · 2026</p>
+          <h1>Har qadamda<br><span class="accent">yengillik</span> va erkinlik</h1>
+          <p class="lead">
+            STEPS krossovkalari kun bo'yi oyoqni charchatmaydi.
+            Yumshoq taglik, nafas oluvchi mato va yengil vazn — hammasi bir joyda.
+          </p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#kolleksiya">Kolleksiyani ko'rish</a>
+            <a class="btn btn-ghost" href="#buyurtma">Buyurtma berish</a>
+          </div>
+
+          <div class="stats">
+            <div class="stat"><strong>12 000+</strong><span>mamnun mijoz</span></div>
+            <div class="stat"><strong>4.9 / 5</strong><span>o'rtacha baho</span></div>
+            <div class="stat"><strong>1 kun</strong><span>yetkazib berish</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="shoe-card">
+            <div class="shoe-glow"></div>
+            <div class="shoe">👟</div>
+            <span class="chip chip-1">Yengil taglik</span>
+            <span class="chip chip-2">-30% chegirma</span>
+            <span class="chip chip-3">5 o'lcham</span>
+          </div>
+          <p class="hero-note">Model: <strong>Air Run</strong> · 690 000 so'm</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- AFZALLIKLAR -->
+    <section class="section" id="afzallik">
+      <div class="container">
+        <h2 class="section-title">Nega aynan STEPS?</h2>
+        <p class="section-sub">To'rt sabab, nega mijozlar bizni tanlaydi.</p>
+
+        <div class="cards">
+          <article class="feature">
+            <div class="feature-icon">🪶</div>
+            <h3>Juda yengil</h3>
+            <p>Bitta krossovka atigi 240 gramm. Oyoqda borligini sezmaysiz.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">💨</div>
+            <h3>Nafas oladi</h3>
+            <p>Maxsus to'r mato havo o'tkazadi, oyoq terlamaydi.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">🛡️</div>
+            <h3>2 yil kafolat</h3>
+            <p>Taglik yirtilsa yoki tikuv ochilsa — bepul almashtiramiz.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">🚚</div>
+            <h3>Tez yetkazish</h3>
+            <p>Toshkent bo'ylab 1 kunda, viloyatlarga 3 kunda.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- KOLLEKSIYA -->
+    <section class="section section-alt" id="kolleksiya">
+      <div class="container">
+        <h2 class="section-title">Kolleksiya</h2>
+        <p class="section-sub">Bugun eng ko'p sotilayotgan uch model.</p>
+
+        <div class="products">
+          <article class="product" data-name="Air Run" data-price="690000">
+            <div class="product-img img-1">👟</div>
+            <div class="product-body">
+              <h3>Air Run</h3>
+              <p class="product-desc">Yugurish uchun yengil model.</p>
+              <div class="product-bottom">
+                <div class="price">
+                  <span class="price-old">990 000</span>
+                  690 000 so'm
+                </div>
+                <button class="btn btn-primary add-btn" type="button">Savatga</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" data-name="Street Pro" data-price="750000">
+            <div class="product-img img-2">👟</div>
+            <div class="product-body">
+              <h3>Street Pro</h3>
+              <p class="product-desc">Har kuni shahar uchun mustahkam.</p>
+              <div class="product-bottom">
+                <div class="price">
+                  <span class="price-old">1 050 000</span>
+                  750 000 so'm
+                </div>
+                <button class="btn btn-primary add-btn" type="button">Savatga</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" data-name="Cloud Step" data-price="820000">
+            <div class="product-img img-3">👟</div>
+            <div class="product-body">
+              <h3>Cloud Step</h3>
+              <p class="product-desc">Bulutdek yumshoq taglik.</p>
+              <div class="product-bottom">
+                <div class="price">
+                  <span class="price-old">1 150 000</span>
+                  820 000 so'm
+                </div>
+                <button class="btn btn-primary add-btn" type="button">Savatga</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FIKRLAR -->
+    <section class="section" id="fikrlar">
+      <div class="container">
+        <h2 class="section-title">Xaridorlar fikri</h2>
+        <p class="section-sub">500 dan ortiq sharhlar ichidan tanlandi.</p>
+
+        <div class="cards cards-3">
+          <blockquote class="review">
+            <p class="stars">★★★★★</p>
+            <p>“Ikki oydan beri har kuni kiyaman. Oyoq umuman charchamaydi.”</p>
+            <footer>— Dilnoza, Toshkent</footer>
+          </blockquote>
+          <blockquote class="review">
+            <p class="stars">★★★★★</p>
+            <p>“O'lcham to'g'ri keldi, yetkazish ham tez bo'ldi. Rahmat!”</p>
+            <footer>— Sardor, Samarqand</footer>
+          </blockquote>
+          <blockquote class="review">
+            <p class="stars">★★★★☆</p>
+            <p>“Narxi va sifati mos. Do'stlarimga ham tavsiya qildim.”</p>
+            <footer>— Kamola, Buxoro</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUYURTMA FORMASI -->
+    <section class="section section-order" id="buyurtma">
+      <div class="container order-inner">
+        <div class="order-text">
+          <h2 class="section-title">Buyurtma berish</h2>
+          <p class="section-sub">
+            Formani to'ldiring — operator 10 daqiqa ichida qo'ng'iroq qiladi.
+            To'lov yetkazib berilganda, naqd yoki karta orqali.
+          </p>
+          <ul class="checklist">
+            <li>Yetkazib berish — bepul</li>
+            <li>O'lcham mos kelmasa — 14 kun ichida almashtirish</li>
+            <li>2 yil kafolat</li>
+          </ul>
+        </div>
+
+        <form class="order-form" id="orderForm" novalidate>
+          <label>Ismingiz
+            <input type="text" id="name" name="name" placeholder="Masalan: Ali" required>
+          </label>
+          <label>Telefon raqam
+            <input type="tel" id="phone" name="phone" placeholder="+998 90 123 45 67" required>
+          </label>
+          <label>O'lcham
+            <select id="size" name="size">
+              <option value="38">38</option>
+              <option value="39">39</option>
+              <option value="40" selected>40</option>
+              <option value="41">41</option>
+              <option value="42">42</option>
+            </select>
+          </label>
+          <button class="btn btn-primary btn-full" type="submit">Buyurtma yuborish</button>
+          <p class="form-msg" id="formMsg"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="logo">STEPS<span>.</span></p>
+      <p>Har qadamda yengillik.</p>
+      <p>© 2026 STEPS. Barcha huquqlar himoyalangan.</p>
+    </div>
+  </footer>
+
+  <!-- SAVAT PANELI -->
+  <aside class="cart-panel" id="cartPanel" aria-hidden="true">
+    <div class="cart-head">
+      <h3>Savat</h3>
+      <button class="cart-close" id="cartClose" type="button" aria-label="Yopish">✕</button>
+    </div>
+    <ul class="cart-list" id="cartList"></ul>
+    <div class="cart-foot">
+      <p>Jami: <strong id="cartTotal">0 so'm</strong></p>
+      <button class="btn btn-primary btn-full" id="checkoutBtn" type="button">Buyurtmani rasmiylashtirish</button>
+    </div>
+  </aside>
+
+  <!-- Bildirishnoma (toast) -->
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
